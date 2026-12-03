@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there! 👋 I'm Tanya
 
-<!--
-**chaudharytanya95-tcg/chaudharytanya95-tcg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+I am developing my skills in Data Science, Machine Learning, and Artificial Intelligence through structured learning and hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Here, I share my learning progress, practical implementations, and projects as I explore data-driven technologies and emerging AI applications.
+
+## Areas of Interest
+- Data Science & Analytics
+- Python and SQL
+- Machine Learning
+- Generative AI
+- Agentic AI
+
+## Currently Learning
+- Data Science and Machine Learning
+- Generative AI and Agentic AI
+- Data Analysis and Python
