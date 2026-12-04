@@ -1,82 +1,86 @@
 
 <div align="center">
 
-<img src="./profile-banner.png" width="100%" alt="Tanya Chaudhary - AI and Technology"/>
+<img src="./profile-banner.png" width="100%" alt="Tanya Chaudhary | Data Science and AI"/>
 
-# Hi, I'm Tanya Chaudhary 👋
+# TANYA CHAUDHARY
 
-### Data Science | Artificial Intelligence | Generative AI
+### DATA SCIENCE · ARTIFICIAL INTELLIGENCE · GENERATIVE AI
 
 Exploring the evolving worlds of Data Science and AI, building practical solutions and experimenting with intelligent systems and emerging technologies.
 
-<a href="https://www.linkedin.com/in/tanya-chaudhary-aa0491189/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
-<a href="https://www.kaggle.com/tanyachaudhary22">
-  <img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
-</a>
+[LinkedIn](https://www.linkedin.com/in/tanya-chaudhary-aa0491189/) &nbsp; · &nbsp; [Kaggle](https://www.kaggle.com/tanyachaudhary22) &nbsp; · &nbsp; [GitHub](https://github.com/chaudharytanya95-tcg)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## ABOUT ME
 
-- Exploring Artificial Intelligence, Generative AI and Machine Learning.
-- Building practical projects across Data Science and AI.
-- Interested in intelligent systems, emerging technologies and real-world AI applications.
-- Continuously developing technical and analytical skills through hands-on learning.
+I am interested in the intersection of data, technology and artificial intelligence. My focus is on developing practical skills, exploring emerging AI technologies and applying what I learn through hands-on projects.
 
-## 🛠️ Technologies & Tools
+Currently expanding my knowledge across Data Science, Machine Learning, Generative AI and Agentic AI.
 
-### 💻 Programming & Data Analysis
+---
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+## TECHNOLOGY STACK
 
-### 🤖 Artificial Intelligence
+### Programming & Data Science
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=python,mysql" height="45" alt="Python and MySQL"/>
+</div>
 
 <p>
-<img src="https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep_Learning-315B8A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Generative_AI-6C47B8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agentic_AI-315B8A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Intelligent_Automation-167D8D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 </p>
 
-### ⚙️ Tools & Platforms
+### Artificial Intelligence
 
 <p>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine_Learning-263B55?style=flat-square"/>
+<img src="https://img.shields.io/badge/Deep_Learning-315B8A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Generative_AI-7051B8?style=flat-square"/>
+<img src="https://img.shields.io/badge/Agentic_AI-167D8D?style=flat-square"/>
+<img src="https://img.shields.io/badge/Intelligent_Automation-287A70?style=flat-square"/>
 </p>
 
-## 🚀 Featured Projects
+### Tools & Platforms
 
-*Exploring practical applications through hands-on projects in Data Science, Machine Learning and AI.*
+<div align="left">
+<img src="https://skillicons.dev/icons?i=github,vscode,notion" height="40" alt="GitHub, VS Code and Notion"/>
+</div>
 
-<!-- Featured project cards and repository links will be added here -->
+<p>
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+</p>
 
-## 📚 Currently Exploring
+---
 
-- Machine Learning and Deep Learning
+## SELECTED PROJECTS
+
+Exploring practical applications through projects across Data Science, Machine Learning and Artificial Intelligence.
+
+<!-- Project showcase will be added here -->
+
+---
+
+## CURRENTLY EXPLORING
+
 - Generative AI and Large Language Models
-- Agentic AI and AI-powered applications
+- Agentic AI and AI-powered workflows
+- Machine Learning and Deep Learning
 - Intelligent Automation
-- Data Science and Advanced Analytics
+- Applied Data Science
 
 ---
 
 <div align="center">
 
-### Thanks for visiting my profile! 👋
-
-*Always learning, building and exploring what's next in AI.*
+*Building, experimenting and learning — one project at a time.*
 
 </div>
+
