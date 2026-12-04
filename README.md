@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="profile-banner.png" width="100%" alt="Tanya Chaudhary - AI and Technology"/>
+<img src="./profile-banner.png" width="100%" alt="Tanya Chaudhary - AI and Technology"/>
 
 # Hi, I'm Tanya Chaudhary 👋
 
@@ -9,7 +9,7 @@
 
 Exploring the evolving worlds of Data Science and AI, building practical solutions and experimenting with intelligent systems and emerging technologies.
 
-<a href="www.linkedin.com/in/tanya-chaudhary-aa0491189">
+<a href="https://www.linkedin.com/in/tanya-chaudhary-aa0491189/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
 </a>
 <a href="https://www.kaggle.com/tanyachaudhary22">
@@ -29,7 +29,7 @@ Exploring the evolving worlds of Data Science and AI, building practical solutio
 
 ## 🛠️ Technologies & Tools
 
-### Programming & Data Analysis
+### 💻 Programming & Data Analysis
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -39,21 +39,29 @@ Exploring the evolving worlds of Data Science and AI, building practical solutio
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-### AI & Development
+### 🤖 Artificial Intelligence
 
 <p>
 <img src="https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Deep_Learning-315B8A?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Generative_AI-6C47B8?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Agentic_AI-315B8A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Intelligent_Automation-167D8D?style=for-the-badge"/>
+</p>
+
+### ⚙️ Tools & Platforms
+
+<p>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
 
 ## 🚀 Featured Projects
 
 *Exploring practical applications through hands-on projects in Data Science, Machine Learning and AI.*
 
-<!-- Project cards will be added here -->
+<!-- Featured project cards and repository links will be added here -->
 
 ## 📚 Currently Exploring
 
